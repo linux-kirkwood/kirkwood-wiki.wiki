@@ -1,0 +1,6 @@
+= Linux Kirkwood wiki =
+
+* U-boot
+* Linux kernel
+* Bootable USB stick
+* Debian rootfs
