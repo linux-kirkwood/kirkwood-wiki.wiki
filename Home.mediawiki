@@ -1,6 +1,10 @@
 = Linux Kirkwood wiki =
 
-* U-boot
-* Linux kernel
-* Bootable USB stick
-* Debian rootfs
+This solidifies and gathers information from forums and other source to hopefully provide slightly more durable and structured information, on how to build and maintain marvel kirkwood based devices.
+
+* [[U-boot]]
+* [[Linux kernel]]
+* [[Bootable USB stick]]
+* [[Debian rootfs]]
+* Devices:
+** [[Zyxel NSA325]]
